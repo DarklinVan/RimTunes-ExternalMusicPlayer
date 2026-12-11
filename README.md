@@ -11,6 +11,9 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" />
   </a>
+  <a href="https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer">
+    <img src="https://img.shields.io/badge/GitHub-DarklinVan%2FRimTunes--ExternalMusicPlayer-181717.svg?logo=github" alt="GitHub" />
+  </a>
 </p>
 
 <p align="center">
