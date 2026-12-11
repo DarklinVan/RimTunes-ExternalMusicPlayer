@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimTunesExternalPlayer_TabLabel>外部プレイヤー</RimTunesExternalPlayer_TabLabel>
+  <RimTunesExternalPlayer_SectionStatus>外部で再生中</RimTunesExternalPlayer_SectionStatus>
+  <RimTunesExternalPlayer_SectionGeneral>一般</RimTunesExternalPlayer_SectionGeneral>
+
+  <RimTunesExternalPlayer_Enable>音楽アプリを検出する</RimTunesExternalPlayer_Enable>
+  <RimTunesExternalPlayer_EnableDesc>Windows のメディアインターフェイス経由で、NetEase Cloud Music、QQ Music、KuGou などが再生中の曲を読み取ります。</RimTunesExternalPlayer_EnableDesc>
+  <RimTunesExternalPlayer_ShowOverlay>ミニプレイヤーに外部の曲を表示する</RimTunesExternalPlayer_ShowOverlay>
+  <RimTunesExternalPlayer_ShowOverlayDesc>外部アプリの再生中は、フローティングミニプレイヤーに RimTunes の曲ではなくその曲を表示します。</RimTunesExternalPlayer_ShowOverlayDesc>
+  <RimTunesExternalPlayer_ShowArt>アルバムアートを表示する</RimTunesExternalPlayer_ShowArt>
+  <RimTunesExternalPlayer_ShowArtDesc>音楽アプリが提供するカバー画像を表示します。</RimTunesExternalPlayer_ShowArtDesc>
+  <RimTunesExternalPlayer_Verbose>詳細ログ</RimTunesExternalPlayer_Verbose>
+  <RimTunesExternalPlayer_VerboseDesc>ヘルパーと音声の受け渡しの詳細をログに書き出します。</RimTunesExternalPlayer_VerboseDesc>
+
+  <RimTunesExternalPlayer_Restart>メディアブリッジを再起動</RimTunesExternalPlayer_Restart>
+  <RimTunesExternalPlayer_RestartDesc>Windows のメディアコントロールと通信するヘルパープロセスを終了して再起動します。</RimTunesExternalPlayer_RestartDesc>
+
+  <RimTunesExternalPlayer_NotWindows>外部プレイヤーの検出は Windows でのみ動作します。</RimTunesExternalPlayer_NotWindows>
+  <RimTunesExternalPlayer_HelperNotRunning>メディアブリッジが動作していません。</RimTunesExternalPlayer_HelperNotRunning>
+  <RimTunesExternalPlayer_NoSession>Windows に登録されている音楽アプリはありません。</RimTunesExternalPlayer_NoSession>
+  <RimTunesExternalPlayer_UnknownApp>音楽アプリ</RimTunesExternalPlayer_UnknownApp>
+  <RimTunesExternalPlayer_UnknownTrack>不明な曲</RimTunesExternalPlayer_UnknownTrack>
+
+  <RimTunesExternalPlayer_StatusPlaying>再生中</RimTunesExternalPlayer_StatusPlaying>
+  <RimTunesExternalPlayer_StatusPaused>一時停止</RimTunesExternalPlayer_StatusPaused>
+  <RimTunesExternalPlayer_StatusStopped>停止</RimTunesExternalPlayer_StatusStopped>
+  <RimTunesExternalPlayer_StatusChanging>切り替え中</RimTunesExternalPlayer_StatusChanging>
+  <RimTunesExternalPlayer_StatusClosed>終了</RimTunesExternalPlayer_StatusClosed>
+
+  <RimTunesExternalPlayer_TipPrev>外部の前の曲</RimTunesExternalPlayer_TipPrev>
+  <RimTunesExternalPlayer_TipPlay>外部の音楽を再生</RimTunesExternalPlayer_TipPlay>
+  <RimTunesExternalPlayer_TipPause>外部の音楽を一時停止</RimTunesExternalPlayer_TipPause>
+  <RimTunesExternalPlayer_TipNext>外部の次の曲</RimTunesExternalPlayer_TipNext>
+  <RimTunesExternalPlayer_TipRimPrev>RimTunes の前の曲</RimTunesExternalPlayer_TipRimPrev>
+  <RimTunesExternalPlayer_TipRimPlay>RimTunes を再生</RimTunesExternalPlayer_TipRimPlay>
+  <RimTunesExternalPlayer_TipRimPause>RimTunes を一時停止</RimTunesExternalPlayer_TipRimPause>
+  <RimTunesExternalPlayer_TipRimNext>RimTunes の次の曲</RimTunesExternalPlayer_TipRimNext>
+  <RimTunesExternalPlayer_TipSettings>外部プレイヤーの設定</RimTunesExternalPlayer_TipSettings>
+  <RimTunesExternalPlayer_PageEmptyTitle>外部の音楽アプリが見つかりません</RimTunesExternalPlayer_PageEmptyTitle>
+  <RimTunesExternalPlayer_PageEmptyBody>NetEase Cloud Music、QQ Music、KuGou など、Windows のメディアコントロールに表示されるアプリで曲を再生してください。</RimTunesExternalPlayer_PageEmptyBody>
+  <RimTunesExternalPlayer_OpenSettings>設定を開く</RimTunesExternalPlayer_OpenSettings>
+  <RimTunesExternalPlayer_Sources>音源</RimTunesExternalPlayer_Sources>
+  <RimTunesExternalPlayer_TipSwitchSource>このプレイヤーに切り替え</RimTunesExternalPlayer_TipSwitchSource>
+</LanguageData>

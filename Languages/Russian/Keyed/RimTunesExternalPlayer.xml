@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimTunesExternalPlayer_TabLabel>Внешний плеер</RimTunesExternalPlayer_TabLabel>
+  <RimTunesExternalPlayer_SectionStatus>Сейчас играет снаружи</RimTunesExternalPlayer_SectionStatus>
+  <RimTunesExternalPlayer_SectionGeneral>Общие</RimTunesExternalPlayer_SectionGeneral>
+
+  <RimTunesExternalPlayer_Enable>Определять музыкальные приложения</RimTunesExternalPlayer_Enable>
+  <RimTunesExternalPlayer_EnableDesc>Читает через медиаинтерфейс Windows, что играют NetEase Cloud Music, QQ Music, KuGou и другие приложения.</RimTunesExternalPlayer_EnableDesc>
+  <RimTunesExternalPlayer_ShowOverlay>Показывать внешний трек в мини-плеере</RimTunesExternalPlayer_ShowOverlay>
+  <RimTunesExternalPlayer_ShowOverlayDesc>Пока внешнее приложение играет, плавающий мини-плеер показывает его трек вместо песни RimTunes.</RimTunesExternalPlayer_ShowOverlayDesc>
+  <RimTunesExternalPlayer_ShowArt>Показывать обложку альбома</RimTunesExternalPlayer_ShowArt>
+  <RimTunesExternalPlayer_ShowArtDesc>Показывать обложку, которую передаёт музыкальное приложение.</RimTunesExternalPlayer_ShowArtDesc>
+  <RimTunesExternalPlayer_Verbose>Подробный журнал</RimTunesExternalPlayer_Verbose>
+  <RimTunesExternalPlayer_VerboseDesc>Записывать в журнал работу помощника и передачу звука.</RimTunesExternalPlayer_VerboseDesc>
+
+  <RimTunesExternalPlayer_Restart>Перезапустить медиамост</RimTunesExternalPlayer_Restart>
+  <RimTunesExternalPlayer_RestartDesc>Завершает и снова запускает вспомогательный процесс, который общается с элементами управления мультимедиа Windows.</RimTunesExternalPlayer_RestartDesc>
+
+  <RimTunesExternalPlayer_NotWindows>Определение внешнего плеера работает только в Windows.</RimTunesExternalPlayer_NotWindows>
+  <RimTunesExternalPlayer_HelperNotRunning>Медиамост не запущен.</RimTunesExternalPlayer_HelperNotRunning>
+  <RimTunesExternalPlayer_NoSession>Сейчас ни одно музыкальное приложение не зарегистрировано в Windows.</RimTunesExternalPlayer_NoSession>
+  <RimTunesExternalPlayer_UnknownApp>Музыкальное приложение</RimTunesExternalPlayer_UnknownApp>
+  <RimTunesExternalPlayer_UnknownTrack>Неизвестный трек</RimTunesExternalPlayer_UnknownTrack>
+
+  <RimTunesExternalPlayer_StatusPlaying>Играет</RimTunesExternalPlayer_StatusPlaying>
+  <RimTunesExternalPlayer_StatusPaused>Пауза</RimTunesExternalPlayer_StatusPaused>
+  <RimTunesExternalPlayer_StatusStopped>Остановлено</RimTunesExternalPlayer_StatusStopped>
+  <RimTunesExternalPlayer_StatusChanging>Переключение</RimTunesExternalPlayer_StatusChanging>
+  <RimTunesExternalPlayer_StatusClosed>Закрыто</RimTunesExternalPlayer_StatusClosed>
+
+  <RimTunesExternalPlayer_TipPrev>Предыдущий внешний трек</RimTunesExternalPlayer_TipPrev>
+  <RimTunesExternalPlayer_TipPlay>Включить внешнюю музыку</RimTunesExternalPlayer_TipPlay>
+  <RimTunesExternalPlayer_TipPause>Пауза внешней музыки</RimTunesExternalPlayer_TipPause>
+  <RimTunesExternalPlayer_TipNext>Следующий внешний трек</RimTunesExternalPlayer_TipNext>
+  <RimTunesExternalPlayer_TipRimPrev>Предыдущий трек RimTunes</RimTunesExternalPlayer_TipRimPrev>
+  <RimTunesExternalPlayer_TipRimPlay>Включить RimTunes</RimTunesExternalPlayer_TipRimPlay>
+  <RimTunesExternalPlayer_TipRimPause>Пауза RimTunes</RimTunesExternalPlayer_TipRimPause>
+  <RimTunesExternalPlayer_TipRimNext>Следующий трек RimTunes</RimTunesExternalPlayer_TipRimNext>
+  <RimTunesExternalPlayer_TipSettings>Настройки внешнего плеера</RimTunesExternalPlayer_TipSettings>
+  <RimTunesExternalPlayer_PageEmptyTitle>Внешнее музыкальное приложение не обнаружено</RimTunesExternalPlayer_PageEmptyTitle>
+  <RimTunesExternalPlayer_PageEmptyBody>Включите песню в NetEase Cloud Music, QQ Music, KuGou или другом приложении, которое отображается в элементах управления мультимедиа Windows.</RimTunesExternalPlayer_PageEmptyBody>
+  <RimTunesExternalPlayer_OpenSettings>Открыть настройки</RimTunesExternalPlayer_OpenSettings>
+  <RimTunesExternalPlayer_Sources>Источники</RimTunesExternalPlayer_Sources>
+  <RimTunesExternalPlayer_TipSwitchSource>Переключиться на этот плеер</RimTunesExternalPlayer_TipSwitchSource>
+</LanguageData>

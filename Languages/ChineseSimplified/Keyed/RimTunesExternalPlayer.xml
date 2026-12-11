@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimTunesExternalPlayer_TabLabel>外部播放器</RimTunesExternalPlayer_TabLabel>
+  <RimTunesExternalPlayer_SectionStatus>外部正在播放</RimTunesExternalPlayer_SectionStatus>
+  <RimTunesExternalPlayer_SectionGeneral>常规</RimTunesExternalPlayer_SectionGeneral>
+
+  <RimTunesExternalPlayer_Enable>识别音乐软件</RimTunesExternalPlayer_Enable>
+  <RimTunesExternalPlayer_EnableDesc>通过 Windows 媒体接口读取网易云音乐、QQ 音乐、酷狗等软件正在播放的歌曲。</RimTunesExternalPlayer_EnableDesc>
+  <RimTunesExternalPlayer_ShowOverlay>在迷你播放器中显示外部歌曲</RimTunesExternalPlayer_ShowOverlay>
+  <RimTunesExternalPlayer_ShowOverlayDesc>外部软件播放时，悬浮迷你播放器改为显示该软件正在播放的歌曲。</RimTunesExternalPlayer_ShowOverlayDesc>
+  <RimTunesExternalPlayer_ShowArt>显示专辑封面</RimTunesExternalPlayer_ShowArt>
+  <RimTunesExternalPlayer_ShowArtDesc>显示音乐软件提供的封面图片。</RimTunesExternalPlayer_ShowArtDesc>
+  <RimTunesExternalPlayer_Verbose>详细日志</RimTunesExternalPlayer_Verbose>
+  <RimTunesExternalPlayer_VerboseDesc>将桥接进程与音频接管细节写入日志。</RimTunesExternalPlayer_VerboseDesc>
+
+  <RimTunesExternalPlayer_Restart>重启媒体桥接</RimTunesExternalPlayer_Restart>
+  <RimTunesExternalPlayer_RestartDesc>结束并重新启动与 Windows 媒体控制通信的辅助进程。</RimTunesExternalPlayer_RestartDesc>
+
+  <RimTunesExternalPlayer_NotWindows>外部播放器识别仅支持 Windows。</RimTunesExternalPlayer_NotWindows>
+  <RimTunesExternalPlayer_HelperNotRunning>媒体桥接未运行。</RimTunesExternalPlayer_HelperNotRunning>
+  <RimTunesExternalPlayer_NoSession>目前没有音乐软件在 Windows 中注册。</RimTunesExternalPlayer_NoSession>
+  <RimTunesExternalPlayer_UnknownApp>音乐软件</RimTunesExternalPlayer_UnknownApp>
+  <RimTunesExternalPlayer_UnknownTrack>未知曲目</RimTunesExternalPlayer_UnknownTrack>
+
+  <RimTunesExternalPlayer_StatusPlaying>播放中</RimTunesExternalPlayer_StatusPlaying>
+  <RimTunesExternalPlayer_StatusPaused>已暂停</RimTunesExternalPlayer_StatusPaused>
+  <RimTunesExternalPlayer_StatusStopped>已停止</RimTunesExternalPlayer_StatusStopped>
+  <RimTunesExternalPlayer_StatusChanging>切换中</RimTunesExternalPlayer_StatusChanging>
+  <RimTunesExternalPlayer_StatusClosed>已关闭</RimTunesExternalPlayer_StatusClosed>
+
+  <RimTunesExternalPlayer_TipPrev>外部上一首</RimTunesExternalPlayer_TipPrev>
+  <RimTunesExternalPlayer_TipPlay>播放外部音乐</RimTunesExternalPlayer_TipPlay>
+  <RimTunesExternalPlayer_TipPause>暂停外部音乐</RimTunesExternalPlayer_TipPause>
+  <RimTunesExternalPlayer_TipNext>外部下一首</RimTunesExternalPlayer_TipNext>
+  <RimTunesExternalPlayer_TipRimPrev>RimTunes 上一首</RimTunesExternalPlayer_TipRimPrev>
+  <RimTunesExternalPlayer_TipRimPlay>播放 RimTunes</RimTunesExternalPlayer_TipRimPlay>
+  <RimTunesExternalPlayer_TipRimPause>暂停 RimTunes</RimTunesExternalPlayer_TipRimPause>
+  <RimTunesExternalPlayer_TipRimNext>RimTunes 下一首</RimTunesExternalPlayer_TipRimNext>
+  <RimTunesExternalPlayer_TipSettings>外部播放器设置</RimTunesExternalPlayer_TipSettings>
+  <RimTunesExternalPlayer_PageEmptyTitle>没有检测到外部音乐软件</RimTunesExternalPlayer_PageEmptyTitle>
+  <RimTunesExternalPlayer_PageEmptyBody>先在网易云音乐、QQ 音乐、酷狗等会出现在 Windows 媒体控制里的软件中播放一首歌。</RimTunesExternalPlayer_PageEmptyBody>
+  <RimTunesExternalPlayer_OpenSettings>打开设置</RimTunesExternalPlayer_OpenSettings>
+  <RimTunesExternalPlayer_Sources>音源</RimTunesExternalPlayer_Sources>
+  <RimTunesExternalPlayer_TipSwitchSource>切换到此播放器</RimTunesExternalPlayer_TipSwitchSource>
+</LanguageData>

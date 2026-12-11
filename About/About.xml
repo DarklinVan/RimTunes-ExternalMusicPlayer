@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ModMetaData>
+  <name>RimTunes - 外部音乐播放器</name>
+  <author>DarklinVan</author>
+  <packageId>DarklinVan.RimTunes.ExternalMusicPlayer</packageId>
+  <modVersion>1.1.3</modVersion>
+  <modIconPath>About/ModIcon.png</modIconPath>
+  <description>开发这个MOD的起因很简单：我用网易云听歌，游戏里的 BGM 跟它混在一起会很吵，但是alt+tab 切出去换首歌再切回来，alt 键还容易卡住，把游戏内音乐整个关掉吧，又可惜，有时候还是想听听原版和 mod 里的歌。
+
+所以做了这么个东西：让 RimTunes 直接认出 Windows 上正在放歌的软件（跟 Win+G 那个媒体浮层是同一套接口），歌名、歌手、封面都接进 RimTunes 自己的界面，暂停、上一首、下一首也能直接点
+· 网易云一响，RimTunes 停；这时候你把网易云暂停，RimTunes 也不会自己蹦出来
+· 想听游戏里的歌了，就在 RimTunes 里点播放，音频还回来，网易云那边会暂停
+· 网易云关掉，音频自动还给 RimTunes；它再放起来，又归它
+
+快捷键和悬浮窗也跟着这套规则走：外部放歌时，暂停 / 上一首 / 下一首直接操作外部播放器，悬浮窗显示「歌名 - 歌手」；外部关掉了才换回 RimTunes 自己的歌。后台开着好几个播放器的话，外部播放器页最下面能直接切。
+
+网易云音乐、QQ 音乐、酷狗音乐都认，其他会出现在 Windows 媒体浮层里的播放器也认。需要 RimWorld 1.7、RimTunes 和 Harmony，系统 Windows 10/11。不注册媒体会话的播放器抓不到，这个只能这样。
+
+[AI使用声明]
+代码和界面文案是人工智能大肥鱼写的，需求，测试和发布是能工智人来的，源码跟模组一起以 MIT 许可公开。
+</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>DepsCian.RimTunes</packageId>
+      <displayName>RimTunes</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3399705740</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>depscian.rimtunes</li>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+</ModMetaData>

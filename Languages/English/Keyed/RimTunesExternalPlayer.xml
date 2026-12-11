@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimTunesExternalPlayer_TabLabel>External Player</RimTunesExternalPlayer_TabLabel>
+  <RimTunesExternalPlayer_SectionStatus>Now playing elsewhere</RimTunesExternalPlayer_SectionStatus>
+  <RimTunesExternalPlayer_SectionGeneral>General</RimTunesExternalPlayer_SectionGeneral>
+
+  <RimTunesExternalPlayer_Enable>Detect music apps</RimTunesExternalPlayer_Enable>
+  <RimTunesExternalPlayer_EnableDesc>Read what NetEase Cloud Music, QQ Music, KuGou and other apps are playing through the Windows media interface.</RimTunesExternalPlayer_EnableDesc>
+  <RimTunesExternalPlayer_ShowOverlay>Show external track in the mini-player</RimTunesExternalPlayer_ShowOverlay>
+  <RimTunesExternalPlayer_ShowOverlayDesc>While an external app is playing, the floating mini-player shows that track instead of RimTunes' own song.</RimTunesExternalPlayer_ShowOverlayDesc>
+  <RimTunesExternalPlayer_ShowArt>Show album art</RimTunesExternalPlayer_ShowArt>
+  <RimTunesExternalPlayer_ShowArtDesc>Display the cover image reported by the music app.</RimTunesExternalPlayer_ShowArtDesc>
+  <RimTunesExternalPlayer_Verbose>Verbose logging</RimTunesExternalPlayer_Verbose>
+  <RimTunesExternalPlayer_VerboseDesc>Write helper and hand-off details to the log.</RimTunesExternalPlayer_VerboseDesc>
+
+  <RimTunesExternalPlayer_Restart>Restart media bridge</RimTunesExternalPlayer_Restart>
+  <RimTunesExternalPlayer_RestartDesc>Kill and relaunch the helper process that talks to Windows media controls.</RimTunesExternalPlayer_RestartDesc>
+
+  <RimTunesExternalPlayer_NotWindows>External player detection requires Windows.</RimTunesExternalPlayer_NotWindows>
+  <RimTunesExternalPlayer_HelperNotRunning>Media bridge is not running.</RimTunesExternalPlayer_HelperNotRunning>
+  <RimTunesExternalPlayer_NoSession>No music app is currently registered with Windows.</RimTunesExternalPlayer_NoSession>
+  <RimTunesExternalPlayer_UnknownApp>Music app</RimTunesExternalPlayer_UnknownApp>
+  <RimTunesExternalPlayer_UnknownTrack>Unknown track</RimTunesExternalPlayer_UnknownTrack>
+
+  <RimTunesExternalPlayer_StatusPlaying>Playing</RimTunesExternalPlayer_StatusPlaying>
+  <RimTunesExternalPlayer_StatusPaused>Paused</RimTunesExternalPlayer_StatusPaused>
+  <RimTunesExternalPlayer_StatusStopped>Stopped</RimTunesExternalPlayer_StatusStopped>
+  <RimTunesExternalPlayer_StatusChanging>Changing</RimTunesExternalPlayer_StatusChanging>
+  <RimTunesExternalPlayer_StatusClosed>Closed</RimTunesExternalPlayer_StatusClosed>
+
+  <RimTunesExternalPlayer_TipPrev>Previous external track</RimTunesExternalPlayer_TipPrev>
+  <RimTunesExternalPlayer_TipPlay>Play external music</RimTunesExternalPlayer_TipPlay>
+  <RimTunesExternalPlayer_TipPause>Pause external music</RimTunesExternalPlayer_TipPause>
+  <RimTunesExternalPlayer_TipNext>Next external track</RimTunesExternalPlayer_TipNext>
+  <RimTunesExternalPlayer_TipRimPrev>Previous RimTunes track</RimTunesExternalPlayer_TipRimPrev>
+  <RimTunesExternalPlayer_TipRimPlay>Play RimTunes</RimTunesExternalPlayer_TipRimPlay>
+  <RimTunesExternalPlayer_TipRimPause>Pause RimTunes</RimTunesExternalPlayer_TipRimPause>
+  <RimTunesExternalPlayer_TipRimNext>Next RimTunes track</RimTunesExternalPlayer_TipRimNext>
+  <RimTunesExternalPlayer_TipSettings>External player settings</RimTunesExternalPlayer_TipSettings>
+  <RimTunesExternalPlayer_PageEmptyTitle>No external music app detected</RimTunesExternalPlayer_PageEmptyTitle>
+  <RimTunesExternalPlayer_PageEmptyBody>Start a song in NetEase Cloud Music, QQ Music, KuGou or another app that shows up in the Windows media controls.</RimTunesExternalPlayer_PageEmptyBody>
+  <RimTunesExternalPlayer_OpenSettings>Open settings</RimTunesExternalPlayer_OpenSettings>
+  <RimTunesExternalPlayer_Sources>Sources</RimTunesExternalPlayer_Sources>
+  <RimTunesExternalPlayer_TipSwitchSource>Switch to this player</RimTunesExternalPlayer_TipSwitchSource>
+</LanguageData>
