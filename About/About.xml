@@ -4,6 +4,7 @@
   <author>DarklinVan</author>
   <packageId>DarklinVan.RimTunes.ExternalMusicPlayer</packageId>
   <modVersion>1.1.3</modVersion>
+  <url>https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer</url>
   <modIconPath>About/ModIcon.png</modIconPath>
   <description>非官方附属模组，与 RimTunes 作者 DepsCian 无关。
 

@@ -5,6 +5,12 @@
 <h1 align="center">🎵 RimTunes Companion - 外部音乐播放器</h1>
 
 <p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854363862">
+    <img src="https://img.shields.io/badge/Steam%20Workshop-3854363862-1b2838.svg" alt="Steam Workshop" />
+  </a>
+  <a href="https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer">
+    <img src="https://img.shields.io/badge/GitHub-source-181717.svg" alt="Source on GitHub" />
+  </a>
   <img src="https://img.shields.io/badge/Version-1.1.3-brightgreen.svg" alt="Version 1.1.3" />
   <img src="https://img.shields.io/badge/RimWorld-1.7-purple.svg" alt="RimWorld 1.7" />
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4.svg" alt="Windows 10/11" />
@@ -21,6 +27,10 @@
   RimTunes 的附属模组。认出 Windows 上正在放歌的软件，把歌名、歌手、封面接进 RimTunes，暂停和切歌也能直接点。
 
   非官方，与 RimTunes 作者 DepsCian 无关。
+</p>
+
+<p align="center">
+  创意工坊：<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854363862">3854363862</a> · 源码：<a href="https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer">GitHub</a>
 </p>
 
 ## 为什么整这个
