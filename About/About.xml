@@ -6,22 +6,25 @@
   <modVersion>1.1.3</modVersion>
   <url>https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer</url>
   <modIconPath>About/ModIcon.png</modIconPath>
-  <description>非官方附属模组，与 RimTunes 作者 DepsCian 无关。
+  <description>Unofficial companion mod. Not affiliated with DepsCian, the author of RimTunes.
 
-开发这个MOD的起因很简单：我用网易云听歌，游戏里的 BGM 跟它混在一起会很吵，但是alt+tab 切出去换首歌再切回来，alt 键还容易卡住，把游戏内音乐整个关掉吧，又可惜，有时候还是想听听原版和 mod 里的歌。
+The reason I made this is simple: I listen to music on NetEase Cloud Music, and the in-game BGM mixes with it and gets noisy. And every time I alt+tab out to change the song and come back, the alt key likes to get stuck. Turning the in-game music off entirely felt like a waste though — sometimes I do want to hear the vanilla and mod soundtracks.
 
-所以做了这么个东西：让 RimTunes 直接认出 Windows 上正在放歌的软件（跟 Win+G 那个媒体浮层是同一套接口），歌名、歌手、封面都接进 RimTunes 自己的界面，暂停、上一首、下一首也能直接点
-· 网易云一响，RimTunes 停；这时候你把网易云暂停，RimTunes 也不会自己蹦出来
-· 想听游戏里的歌了，就在 RimTunes 里点播放，音频还回来，网易云那边会暂停
-· 网易云关掉，音频自动还给 RimTunes；它再放起来，又归它
+So I made this thing: RimTunes now recognises the app that is playing music on Windows (the same interface behind the Win+G media flyout) and pulls the title, artist and cover art into RimTunes' own UI. Play, pause, previous and next work right there.
+· NetEase starts playing — RimTunes stops. Pause NetEase and RimTunes will not sneak back on.
+· Want the game's own music again? Press play in RimTunes. The audio comes back and NetEase gets paused.
+· Close NetEase and the audio goes back to RimTunes automatically. Start it again and it takes over again.
 
-快捷键和悬浮窗也跟着这套规则走：外部放歌时，暂停 / 上一首 / 下一首直接操作外部播放器，悬浮窗显示「歌名 - 歌手」；外部关掉了才换回 RimTunes 自己的歌。后台开着好几个播放器的话，外部播放器页最下面能直接切。
+Hotkeys and the floating mini-player follow the same rules: while an external player is playing, pause / previous / next go straight to it, and the widget shows "title - artist". Only when the external player is gone does it switch back to RimTunes' own songs. If you have several players running, the external player page has a switcher at the bottom.
 
-网易云音乐、QQ 音乐、酷狗音乐都认，其他会出现在 Windows 媒体浮层里的播放器也认。需要 RimWorld 1.7、RimTunes 和 Harmony，系统 Windows 10/11。不注册媒体会话的播放器抓不到，这个只能这样。
+NetEase Cloud Music, QQ Music and KuGou are recognised, and so is anything else that shows up in the Windows media flyout. Requires RimWorld 1.7, RimTunes and Harmony, on Windows 10/11. Players that do not register a media session cannot be picked up — that is just how it works.
 
-[AI使用声明]
-代码和界面文案是人工智能大肥鱼写的，需求，测试和发布是能工智人来的，源码跟模组一起以 MIT 许可公开。
-</description>
+GitHub: https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer
+
+Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.
+
+[AI disclosure]
+The code and the UI text were written by AI; the requirements, testing and the release were done by a human. The source ships with the mod under the MIT licence.</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
