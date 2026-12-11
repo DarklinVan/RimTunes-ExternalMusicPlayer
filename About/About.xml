@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <ModMetaData>
-  <name>RimTunes - 外部音乐播放器</name>
+  <name>RimTunes Companion - 外部音乐播放器</name>
   <author>DarklinVan</author>
   <packageId>DarklinVan.RimTunes.ExternalMusicPlayer</packageId>
   <modVersion>1.1.3</modVersion>
   <modIconPath>About/ModIcon.png</modIconPath>
-  <description>开发这个MOD的起因很简单：我用网易云听歌，游戏里的 BGM 跟它混在一起会很吵，但是alt+tab 切出去换首歌再切回来，alt 键还容易卡住，把游戏内音乐整个关掉吧，又可惜，有时候还是想听听原版和 mod 里的歌。
+  <description>非官方附属模组，与 RimTunes 作者 DepsCian 无关。
+
+开发这个MOD的起因很简单：我用网易云听歌，游戏里的 BGM 跟它混在一起会很吵，但是alt+tab 切出去换首歌再切回来，alt 键还容易卡住，把游戏内音乐整个关掉吧，又可惜，有时候还是想听听原版和 mod 里的歌。
 
 所以做了这么个东西：让 RimTunes 直接认出 Windows 上正在放歌的软件（跟 Win+G 那个媒体浮层是同一套接口），歌名、歌手、封面都接进 RimTunes 自己的界面，暂停、上一首、下一首也能直接点
 · 网易云一响，RimTunes 停；这时候你把网易云暂停，RimTunes 也不会自己蹦出来

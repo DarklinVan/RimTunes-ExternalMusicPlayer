@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="About/Preview.png" alt="RimTunes - 外部音乐播放器" />
+  <img src="About/Preview.png" alt="RimTunes Companion - 外部音乐播放器" />
 </p>
 
-<h1 align="center">🎵 RimTunes - 外部音乐播放器</h1>
+<h1 align="center">🎵 RimTunes Companion - 外部音乐播放器</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.1.3-brightgreen.svg" alt="Version 1.1.3" />
@@ -19,6 +19,8 @@
 
 <p align="center">
   RimTunes 的附属模组。认出 Windows 上正在放歌的软件，把歌名、歌手、封面接进 RimTunes，暂停和切歌也能直接点。
+
+  非官方，与 RimTunes 作者 DepsCian 无关。
 </p>
 
 ## 为什么整这个
@@ -72,7 +74,7 @@
 需要这几样一起启用：
 
 - **RimWorld 1.7**
-- **RimTunes**（前置，必须排在前面加载）
+- **RimTunes**（前置，必须排在前面加载，MIT License, Copyright DepsCian）
 - **Harmony**
 - **Windows 10/11**，非 Windows 系统上模组会自己停掉，不报错
 
@@ -99,4 +101,15 @@ SKIP_DEPLOY=1 bash Source/build.sh   # 只编译
 
 ## 许可证
 
-MIT，跟 RimTunes 一致。
+MIT，Copyright 2026 DarklinVan。完整文本见 [LICENSE](LICENSE)。
+
+本模组是 RimTunes 的民间附属模组，与 RimTunes 的作者 DepsCian 没有隶属关系。
+本项目不包含 RimTunes 的任何代码、美术或其他资源，只把它作为运行时前置。
+
+网易云音乐、QQ 音乐、酷狗音乐、Spotify 等名称仅用于说明兼容性，商标归各自所有者。
+
+---
+
+> Portions of the materials used to create this content/mod are trademarks and/or
+> copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon.
+> This content/mod is not official and is not endorsed by Ludeon.

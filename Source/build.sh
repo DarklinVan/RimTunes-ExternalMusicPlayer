@@ -86,7 +86,7 @@ ls -la "$OUT/RimTunes.ExternalPlayer.dll" "$OUT/RimTunesExternalPlayer.exe"
 if [ "${SKIP_DEPLOY:-0}" != "1" ]; then
   echo "== Deploying to $DEPLOY_DIR"
   if mkdir -p "$DEPLOY_DIR" 2>/dev/null; then
-    cp -r "$ROOT/About" "$ROOT/Languages" "$ROOT/Screenshots" "$ROOT/1.7" "$ROOT/README.md" "$DEPLOY_DIR/" && echo "   deployed to $DEPLOY_DIR"
+    cp -r "$ROOT/About" "$ROOT/Languages" "$ROOT/Screenshots" "$ROOT/1.7" "$ROOT/README.md" "$ROOT/LICENSE" "$DEPLOY_DIR/" && echo "   deployed to $DEPLOY_DIR"
   else
     echo "   WARNING: cannot write $DEPLOY_DIR (access denied); skipping deploy." >&2
   fi
