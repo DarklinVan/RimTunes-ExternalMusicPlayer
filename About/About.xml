@@ -5,7 +5,6 @@
   <packageId>DarklinVan.RimTunes.ExternalMusicPlayer</packageId>
   <modVersion>1.1.3</modVersion>
   <modIconPath>About/ModIcon.png</modIconPath>
-  <url>https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer</url>
   <description>开发这个MOD的起因很简单：我用网易云听歌，游戏里的 BGM 跟它混在一起会很吵，但是alt+tab 切出去换首歌再切回来，alt 键还容易卡住，把游戏内音乐整个关掉吧，又可惜，有时候还是想听听原版和 mod 里的歌。
 
 所以做了这么个东西：让 RimTunes 直接认出 Windows 上正在放歌的软件（跟 Win+G 那个媒体浮层是同一套接口），歌名、歌手、封面都接进 RimTunes 自己的界面，暂停、上一首、下一首也能直接点
