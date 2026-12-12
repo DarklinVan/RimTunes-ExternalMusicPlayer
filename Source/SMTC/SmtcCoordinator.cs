@@ -57,8 +57,34 @@ namespace RimTunes.ExternalPlayer
             }
         }
 
-        public const string ModVersion = "1.0.1";
+        // Read from this mod's own About.xml instead of a hand-maintained constant, so the
+        // startup log can never drift from the published build again.
+        public static readonly string ModVersion = ResolveModVersion();
+        public const string PackageId = "darklinvan.rimtunes.externalmusicplayer";
+
         static int AppliedPatches;
+
+        static string ResolveModVersion()
+        {
+            try
+            {
+                var mods = LoadedModManager.RunningModsListForReading;
+                for (int i = 0; i < mods.Count; i++)
+                {
+                    ModContentPack pack = mods[i];
+                    if (pack == null || !string.Equals(pack.PackageId, PackageId, StringComparison.OrdinalIgnoreCase))
+                        continue;
+                    ModMetaData meta = pack.ModMetaData;
+                    if (meta != null && !meta.ModVersion.NullOrEmpty())
+                        return meta.ModVersion;
+                }
+            }
+            catch (Exception e)
+            {
+                Log.Warning("[RimTunes External Player] Could not read mod version: " + e.Message);
+            }
+            return "unknown";
+        }
 
         static void Patch(Harmony harmony, Type type, string method, string postfixName, Type[] args = null, string prefixName = null)
         {
