@@ -71,6 +71,7 @@ namespace RimTunes.ExternalPlayer
         public static bool ExternalSessionActive()
         {
             if (!SmtcBridge.IsWindows) return false;
+            if (SmtcSystem.ManualInternalActive) return false;
             return SmtcSystem.ExternalPresent;
         }
 
@@ -86,6 +87,9 @@ namespace RimTunes.ExternalPlayer
             // back to RimTunes' own song — the external player still owns the widget until it is gone.
             if (!SmtcSystem.ExternalPresent) return false;
             if (!SmtcBridge.State.HasSession) return false;
+            // The user pressed play in RimTunes: the widget goes back to the internal player until
+            // the external app starts playing again on its own.
+            if (SmtcSystem.ManualInternalActive) return false;
             return RimTunesApi.OverlayActive;
         }
 

@@ -11,7 +11,7 @@
   <a href="https://github.com/DarklinVan/RimTunes-ExternalMusicPlayer">
     <img src="https://img.shields.io/badge/GitHub-source-181717.svg" alt="Source on GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Version-1.1.3-brightgreen.svg" alt="Version 1.1.3" />
+  <img src="https://img.shields.io/badge/Version-1.1.4-brightgreen.svg" alt="Version 1.1.4" />
   <img src="https://img.shields.io/badge/RimWorld-1.7-purple.svg" alt="RimWorld 1.7" />
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4.svg" alt="Windows 10/11" />
   <a href="LICENSE">

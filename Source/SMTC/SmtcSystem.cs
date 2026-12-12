@@ -87,6 +87,16 @@ namespace RimTunes.ExternalPlayer
         /// remembered: while that process is alive, or for a short grace period, the player still
         /// counts as present. Only a real shutdown releases it.
         /// </summary>
+        /// <summary>
+        /// True once the user took the audio back by starting RimTunes themselves. While it is set the
+        /// external player no longer owns the mini-player or the hotkeys, until it starts playing again
+        /// by itself (that clears the flag).
+        /// </summary>
+        public static bool ManualInternalActive
+        {
+            get { return _manualOverride; }
+        }
+
         public static bool ExternalPresent
         {
             get
